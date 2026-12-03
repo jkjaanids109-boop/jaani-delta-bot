@@ -6,7 +6,7 @@
     "mode": "15M Trend Setup",
     "pattern": "15M Liquidity Sweep",
     "entry": 58854.5,
-    "sl": 59283.8,
+    "sl": 58854.5,
     "tp1": 57995.9,
     "tp2": 57351.9,
     "net_rr": 1.58,
@@ -15,7 +15,7 @@
     "obstacle_warning": null,
     "funding_rate_pct": 0.0069,
     "funding_warn": "",
-    "tp1_hit": false
+    "tp1_hit": true
   },
   "signal_msg_id": 224,
   "last_candle_ts": 1796272200
