@@ -1,22 +1,6 @@
 {
-  "state": "ACTIVE_TRADE",
-  "trade": {
-    "approved": true,
-    "side": "BUY",
-    "mode": "15M Zone Reversal",
-    "pattern": "15M Liquidity Sweep",
-    "entry": 47647.5,
-    "sl": 47337.2,
-    "tp1": 48268.0,
-    "tp2": 48733.4,
-    "net_rr": 1.54,
-    "lots": 16,
-    "risk_inr": 500.0,
-    "obstacle_warning": null,
-    "funding_rate_pct": -0.0109,
-    "funding_warn": "",
-    "tp1_hit": false
-  },
-  "signal_msg_id": 310,
+  "state": "SCANNING",
+  "trade": null,
+  "signal_msg_id": null,
   "last_candle_ts": 1796641200
 }
