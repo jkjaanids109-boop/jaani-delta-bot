@@ -1,22 +1,6 @@
 {
-  "state": "ACTIVE_TRADE",
-  "trade": {
-    "approved": true,
-    "side": "BUY",
-    "mode": "15M Trend Setup",
-    "pattern": "15M Liquidity Sweep",
-    "entry": 47599.0,
-    "sl": 46620.5,
-    "tp1": 49556.0,
-    "tp2": 51023.8,
-    "net_rr": 1.84,
-    "lots": 5,
-    "risk_inr": 500.0,
-    "obstacle_warning": "\u0927\u094d\u092f\u093e\u0928 \u0926\u0947\u0902: $48,442 \u0915\u0947 \u092a\u093e\u0938 15M \u0930\u0947\u091c\u093c\u093f\u0938\u094d\u091f\u0947\u0902\u0938 \u0939\u0948",
-    "funding_rate_pct": -0.0061,
-    "funding_warn": "\u26a0\ufe0f Funding \u0938\u0947\u091f\u0932\u092e\u0947\u0902\u091f 15 \u092e\u093f\u0928\u091f \u0915\u0947 \u092d\u0940\u0924\u0930 \u0939\u0948!",
-    "tp1_hit": false
-  },
-  "signal_msg_id": 313,
+  "state": "SCANNING",
+  "trade": null,
+  "signal_msg_id": null,
   "last_candle_ts": 1796657400
 }
