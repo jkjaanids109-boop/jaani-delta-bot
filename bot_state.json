@@ -1,6 +1,22 @@
 {
-  "state": "SCANNING",
-  "trade": null,
-  "signal_msg_id": null,
-  "last_candle_ts": 1796783400
+  "state": "ACTIVE_TRADE",
+  "trade": {
+    "approved": true,
+    "side": "BUY",
+    "mode": "15M Trend Setup",
+    "pattern": "15M Liquidity Sweep",
+    "entry": 48203.0,
+    "sl": 47639.2,
+    "tp1": 49330.6,
+    "tp2": 50176.4,
+    "net_rr": 1.73,
+    "lots": 9,
+    "risk_inr": 500.0,
+    "obstacle_warning": null,
+    "funding_rate_pct": 0.0055,
+    "funding_warn": "",
+    "tp1_hit": false
+  },
+  "signal_msg_id": 341,
+  "last_candle_ts": 1796799600
 }
