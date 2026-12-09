@@ -1,6 +1,22 @@
 {
-  "state": "SCANNING",
-  "trade": null,
-  "signal_msg_id": null,
-  "last_candle_ts": 1796799600
+  "state": "ACTIVE_TRADE",
+  "trade": {
+    "approved": true,
+    "side": "BUY",
+    "mode": "15M Trend Setup",
+    "pattern": "15M Pin Bar (Hammer)",
+    "entry": 50760.0,
+    "sl": 49994.7,
+    "tp1": 52290.6,
+    "tp2": 53438.6,
+    "net_rr": 1.78,
+    "lots": 7,
+    "risk_inr": 500.0,
+    "obstacle_warning": null,
+    "funding_rate_pct": -0.0054,
+    "funding_warn": "",
+    "tp1_hit": false
+  },
+  "signal_msg_id": 348,
+  "last_candle_ts": 1796837400
 }
