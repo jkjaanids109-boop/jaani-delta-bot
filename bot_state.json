@@ -1,22 +1,6 @@
 {
-  "state": "ACTIVE_TRADE",
-  "trade": {
-    "approved": true,
-    "side": "SELL",
-    "mode": "15M Trend Setup",
-    "pattern": "15M Pin Bar (Shooting Star)",
-    "entry": 45238.5,
-    "sl": 45238.5,
-    "tp1": 43992.0,
-    "tp2": 43057.2,
-    "net_rr": 1.76,
-    "lots": 8,
-    "risk_inr": 500.0,
-    "obstacle_warning": "\u0927\u094d\u092f\u093e\u0928 \u0926\u0947\u0902: $44,393 \u0915\u0947 \u092a\u093e\u0938 15M \u0938\u092a\u094b\u0930\u094d\u091f \u0939\u0948",
-    "funding_rate_pct": 0.0067,
-    "funding_warn": "",
-    "tp1_hit": true
-  },
-  "signal_msg_id": 415,
+  "state": "SCANNING",
+  "trade": null,
+  "signal_msg_id": null,
   "last_candle_ts": 1797344100
 }
