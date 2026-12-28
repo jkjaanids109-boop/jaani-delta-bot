@@ -6,7 +6,7 @@
     "mode": "15M Zone Reversal",
     "pattern": "15M Liquidity Sweep",
     "entry": 49876.0,
-    "sl": 50318.8,
+    "sl": 49876.0,
     "tp1": 48990.3,
     "tp2": 48326.1,
     "net_rr": 1.65,
@@ -15,7 +15,7 @@
     "obstacle_warning": "\u0927\u094d\u092f\u093e\u0928 \u0926\u0947\u0902: $49,288 \u0915\u0947 \u092a\u093e\u0938 15M \u0938\u092a\u094b\u0930\u094d\u091f \u0939\u0948",
     "funding_rate_pct": -0.0014,
     "funding_warn": "",
-    "tp1_hit": false
+    "tp1_hit": true
   },
   "signal_msg_id": 539,
   "last_candle_ts": 1798381800
